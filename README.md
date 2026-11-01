@@ -1,5 +1,7 @@
 # CampusConnect
 
+![stack: Python](https://img.shields.io/badge/stack-Python-3776AB) ![stack: JavaScript](https://img.shields.io/badge/stack-JavaScript-F7DF1E) ![stack: CSS](https://img.shields.io/badge/stack-CSS-1572B6) ![stack: Batchfile](https://img.shields.io/badge/stack-Batchfile-555) ![platform: Web](https://img.shields.io/badge/platform-Web-6f42c1)
+
 Campus Web-app : Students , Teachers management and Admin Functionalities and Features
 
 ## Overview
