@@ -1,27 +1,23 @@
-# CampusConnect
+# School Portal
 
-![stack: Python](https://img.shields.io/badge/stack-Python-3776AB) ![stack: JavaScript](https://img.shields.io/badge/stack-JavaScript-F7DF1E) ![stack: CSS](https://img.shields.io/badge/stack-CSS-1572B6) ![stack: Batchfile](https://img.shields.io/badge/stack-Batchfile-555) ![platform: Web](https://img.shields.io/badge/platform-Web-6f42c1)
+A full-stack school portal for student, teacher, and administrator workflows.
 
-Campus Web-app : Students , Teachers management and Admin Functionalities and Features
+## Stack
 
-## Overview
+- React frontend
+- Django and Django REST Framework backend
+- PostgreSQL
+- JWT-based authentication
 
-This repository contains the source code and supporting files for **CampusConnect**.
+## Infrastructure
 
-## Getting started
+- Asynchronous frontend-to-API data workflows
+- Docker and Docker Compose for repeatable environments
+- Render configuration for the web API, static frontend, and PostgreSQL service
+- GitHub Actions for testing, builds, security checks, container publishing, and deployment
 
-```bash
-git clone https://github.com/Thousifibrahim/CampusConnect.git
-cd CampusConnect
-```
+Production deployment values, SSH credentials, Docker credentials, and database URLs must be stored as repository or platform secrets.
 
-Check the repository files for the project-specific entry point and setup requirements. Do not commit credentials, API keys, or private configuration files.
+## Local development
 
-## Project links
-
-- [Source code](https://github.com/Thousifibrahim/CampusConnect)
-- [Issues and discussions](https://github.com/Thousifibrahim/CampusConnect/issues)
-
-## License
-
-See the repository's `LICENSE` file, when present.
+The repository includes Docker Compose files, backend and frontend environment examples, migration commands, and service-level Dockerfiles.
